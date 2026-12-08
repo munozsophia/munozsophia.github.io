@@ -71,6 +71,27 @@
             "githubUrl": "https://github.com/munozsophia/computer-graphics-munozsa/tree/main/projects/project2",
             "deployedUrl": "https://cube-world-sand.vercel.app/",
             "videoEmbedUrl": "https://www.youtube.com/embed/XYNQev5NaLc"
+        },
+                {
+            "id": 4,
+            "faIcon": "fa-solid fa-lightbulb",
+            "title": "Project 3 - Graphics-BLINK: Blink City",
+            "tags": ["WebGL2", "GLSL", "JavaScript", "HTML", "CSS", "Web Audio"],
+            "summary": "For Project3 I turned Keenan Crane's Chiba City Blues model into a neon city at night, with Blinn-Phong lighting, custom shaders and a light show synced to music I synthesized in the browser.",
+            "goals": "The goal for this project was to use WebGL2 (no graphics frameworks) to build a festival of light, color and texture across five levels: Blinn-Phong lighting with directional and point lights and a texture swap, interface controls for the lights, material and textures, unusual fragment shaders that can be swapped with useProgram, and a timed and interactive light show.",
+            "process": "I designed a neon city at night, lit by moonlight, an orbiting point light, a magenta point light and a dark blue ambient term. Lighting is done per pixel in world space with Blinn-Phong shading. I wrote seven custom fragment shaders: toon with a neon outline, wire glow from barycentric coordinates, neon rim from a fresnel term, split lights from a per-vertex height value, glowing windows from dark texels, stained glass from the nearest triangle corner, and projection mapping by world position. Photo textures from ambientCG are projected by world position (triplanar) so they run across walls and roofs instead of following the model's UV atlas. The floor can be swapped for one of Keenan Crane's tilings. The show has 9 sections and reads the same clock as a beat I synthesize with Web Audio, so a shockwave ring, the lights and the background pulse on every kick. There is also an interactive mode played with the mouse and keyboard.",
+            "result": "I built a working WebGL2 light show across all levels. I learned how Blinn-Phong diffuse and specular terms work with the half vector, how directional and point lights differ, how to switch between several shader programs, how barycentric coordinates and extra vertex attributes drive effects like wire glow and stained glass, how to project a texture by world position, and how to keep visuals in sync with audio using the audio clock.",
+            "sketches": [
+                "/images/content/project3-design-sketch-1.jpg"
+            ],
+            "screenshots": [
+                "/images/content/project3-level3-projection-mapping.png",
+                "/images/content/project3-level3-wire-glow.png",
+                "/images/content/project3-level4.png"
+            ],
+            "githubUrl": "https://github.com/munozsophia/computer-graphics-munozsa/tree/main/projects/project3",
+            "deployedUrl": "https://blink-city-lights.vercel.app/",
+            "videoEmbedUrl": "https://www.youtube.com/embed/vaZA9w5dyzQ"
         }
     ]
 }
